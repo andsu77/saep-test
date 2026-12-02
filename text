@@ -1,0 +1,14 @@
+• venv (Ambiente Virtual): É uma caixa isolada dentro do seu projeto. Ela guarda o Django e outras bibliotecas que você instalar, evitando conflitos com outros projetos Python do seu computador.
+
+• config (Pasta do Projeto): É o "cérebro" central. Contém arquivos como o settings.py (configurações gerais, senha, banco de dados) e o urls.py (mapa de endereços do site).
+
+• manage.py: É o controle remoto do seu projeto. É um arquivo executável que você usa no terminal para dar ordens ao Django — como ligar o servidor (runserver), criar partes do site (startapp) ou atualizar o banco de dados (migrate).
+
+• db.sqlite3 (Banco de Dados): O Django já vem pronto para guardar informações (usuários, postagens, produtos). Por padrão, ele cria esse arquivo simples (sqlite3) na sua pasta para você não precisar instalar e configurar um banco pesado logo no início.
+
+
+criamos o a organização de pasta em modelo mvt no djano atraves do comando: python manage.py nome_da_pasta
+	No Django (MVT)	Onde fica / O que faz
+Model	Model (models.py)	Cuida dos dados e das tabelas do banco.
+Controller	View (views.py)	É o "cérebro": recebe o acesso, busca dados no Model e decide o que fazer.
+View	Template (arquivos .html)	É a parte visual que o usuário vê na tela.
